@@ -6,3 +6,4 @@ certs/
 *.log
 .idea/
 *.iml
+.mvn-repo/
